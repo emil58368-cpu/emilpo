@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Новости игр</title>
+
+<style>
+body{
+    margin:0;
+    background:#e9ecef;
+    font-family: Arial, sans-serif;
+}
+
+.block{
+    width:1100px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.news{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    width:250px;
+    background:#f5f5f5;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+.info{
+    padding:10px;
+}
+
+.cat{
+    font-size:12px;
+    color:#666;
+}
+
+.title{
+    font-size:14px;
+    font-weight:bold;
+    margin:5px 0;
+}
+
+.time{
+    font-size:12px;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="block">
+    <h2>Новости компьютерных игр</h2>
+
+    <div class="news">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520975922284-8b456906c813?auto=format&fit=crop&w=800&q=80">
+            <div class="info">
+                <div class="cat">MMORPG</div>
+                <div class="title">Для The Lord of the Rings Online вышло обновление</div>
+                <div class="time">Сегодня в 16:00</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="info">
+                <div class="cat">Видеоигры</div>
+                <div class="title">«Звёздные Дни» возвращаются в Warframe</div>
+                <p>В мире Warframe вновь расцвела атмосфера любви...</p>
+                <div class="time">Сегодня в 15:48</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80">
+            <div class="info">
+                <div class="cat">Видеоигры</div>
+                <div class="title">Трейлер авантюриста и детали пиратского тактикса</div>
+                <div class="time">Сегодня в 15:45</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80">
+            <div class="info">
+                <div class="cat">Видеоигры</div>
+                <div class="title">Лицензия на убийство Бонда в 007 First Light</div>
+                <div class="time">Сегодня в 15:30</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
